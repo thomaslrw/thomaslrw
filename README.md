@@ -9,6 +9,6 @@ Currently: making AI-built apps legal and safe.
 | [**UserClimb**](https://github.com/thomaslrw/userclimb) | A marketing brain for your AI: playbooks for 12 kinds of app and a check for AI-sounding drafts | live · MIT |
 | [**CodeWidget**](https://github.com/thomaslrw/CodeWidget) | Turns code from any AI into live desktop widgets on Mac, Windows and Linux | live · MIT |
 
-**Try BreachFlag on your own app:** `npm run scan -- ../your-app` (no account, nothing uploaded)
+**Try BreachFlag on your own app** in 30 seconds, with no account and nothing uploaded: [quick start](https://github.com/thomaslrw/breachflag#try-it-in-30-seconds)
 
 Portfolio: [thomaslrw.github.io](https://thomaslrw.github.io) · Instagram: [@toms.gpt](https://instagram.com/toms.gpt) · TikTok: [@thomas.lrw](https://tiktok.com/@thomas.lrw)
