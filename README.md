@@ -1,16 +1,14 @@
-## Hi there 👋
+# Thomas Whitehead
 
-<!--
-**thomaslrw/thomaslrw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineer turned builder from the UK. I build software with AI, ship it, and open source it.
+Currently: making AI-built apps legal and safe.
 
-Here are some ideas to get you started:
+| Project | What it does | Status |
+| --- | --- | --- |
+| [**BreachFlag**](https://github.com/thomaslrw/breachflag) | Scans AI-built apps for legal, privacy and security issues, then gives you one prompt to fix them all | beta · MIT |
+| [**UserClimb**](https://github.com/thomaslrw/userclimb) | A marketing brain for your AI: playbooks for 12 kinds of app and a check for AI-sounding drafts | live · MIT |
+| [**CodeWidget**](https://github.com/thomaslrw/CodeWidget) | Turns code from any AI into live desktop widgets on Mac, Windows and Linux | live · MIT |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Try BreachFlag on your own app:** `npm run scan -- ../your-app` (no account, nothing uploaded)
+
+Portfolio: [thomaslrw.github.io](https://thomaslrw.github.io) · Instagram: [@toms.gpt](https://instagram.com/toms.gpt) · TikTok: [@thomas.lrw](https://tiktok.com/@thomas.lrw)
